@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Amor | Panadería y Pastelería Artesanal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased selection:bg-lavender-mist selection:text-taupe-dark">
+
+    <!-- ==================== NAVEGACIÓN PRINCIPAL ==================== -->
+    <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-oat/60 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo y Nombre -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-lavender-mist to-lavender-vivid flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-heart text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl sm:text-2xl font-bold text-taupe tracking-tight block leading-none">Dulce Amor</span>
+                        <span class="text-[11px] uppercase tracking-widest text-lavender-vivid font-semibold">Panadería & Pastelería</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-taupe">
+                    <a href="#inicio" class="hover:text-lavender-vivid transition-colors py-2">Inicio</a>
+                    <a href="#catalogo" class="hover:text-lavender-vivid transition-colors py-2">Catálogo</a>
+                    <a href="#esencia" class="hover:text-lavender-vivid transition-colors py-2">Nuestra Esencia</a>
+                    <a href="#contacto" class="hover:text-lavender-vivid transition-colors py-2">Horarios y Ubicación</a>
+                </nav>
+
+                <!-- Botón Acceso Rápido Catálogo & Menú Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="#catalogo" class="hidden sm:flex items-center gap-2 bg-lavender-vivid hover:bg-taupe text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm transition-all">
+                        <i class="fa-solid fa-book-open text-xs"></i>
+                        <span>Ver Catálogo</span>
+                    </a>
+
+                    <!-- Botón hamburguesa móvil -->
+                    <button onclick="toggleMobileMenu()" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl text-taupe hover:bg-oat/40 transition-colors">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú desplegable móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-oat px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#inicio" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Inicio</a>
+            <a href="#catalogo" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Catálogo</a>
+            <a href="#esencia" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Nuestra Esencia</a>
+            <a href="#contacto" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Horarios y Ubicación</a>
+        </div>
+    </header>
+
+    <!-- ==================== SECCIÓN HERO ==================== -->
+    <section id="inicio" class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-28">
+        <!-- Decoración de fondo sutil con paleta lavanda y arena -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-lavender-mist/35 blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -left-24 w-80 h-80 rounded-full bg-caramel/25 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Columna de Texto -->
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lavender-mist/40 border border-lavender-mist text-taupe text-xs font-semibold tracking-wide uppercase">
+                        <i class="fa-solid fa-sparkles text-lavender-vivid"></i>
+                        Dulce Amor • Panadería y Pastelería Artesanal Chilena
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-taupe leading-tight">
+                        Panes con alma y pasteles hechos con <span class="text-lavender-vivid italic font-normal">Dulce Amor</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-taupe/85 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        En <strong>Dulce Amor</strong> combinamos fermentaciones naturales de masa madre con cremas sedosas, frutas frescas y sutiles notas botánicas. Explora nuestro catálogo artesanal y conoce cada una de nuestras creaciones.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#catalogo" class="w-full sm:w-auto px-8 py-4 rounded-full bg-lavender-vivid hover:bg-taupe text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Explorar Catálogo</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                        <a href="#esencia" class="w-full sm:w-auto px-8 py-4 rounded-full bg-oat/40 hover:bg-caramel/40 text-taupe font-semibold text-sm border border-oat transition-all text-center">
+                            Misión, Visión y Valores
+                        </a>
+                    </div>
+
+                    <!-- Indicadores de calidad -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-oat/60 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-taupe">100%</p>
+                            <p class="text-xs text-taupe/75">Casero y hecho con mucho amor </p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-lavender-vivid">Artesanal</p>
+                            <p class="text-xs text-taupe/75">Recetas hechas desde cero</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-taupe">Diario</p>
+                            <p class="text-xs text-taupe/75">Producción fresca cada día</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Visual -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] bg-oat/30">
+                        <img 
+                            src="https://tofuu.getjusto.com/orioneat-local/resized2/pXBY3ko3eJ3Gt8WNp-2400-x.webp" 
+                            alt="Vitrina de pastelería y panadería artesanal Dulce Amor"
+                            onerror="this.src='https://placehold.co/800x600/D4BBE5/8A7368?text=Dulce+Amor+Panaderia'"
+                            class="w-full h-full object-cover"
+                        >
+                        <!-- Tarjeta flotante destacada -->
+                        <div class="absolute bottom-4 left-4 right-4 sm:right-auto sm:max-w-xs bg-cream/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-caramel/50">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-caramel/30 flex items-center justify-center text-taupe shrink-0">
+                                    <i class="fa-solid fa-cake-candles text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-lavender-vivid">Especialidad Dulce Amor</p>
+                                    <p class="font-serif font-bold text-taupe text-sm">Torta Amor, frambuesa</p>
+                                    <p class="text-xs text-taupe/80">10 a 12 porciones • $22.000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATÁLOGO DE PRODUCTOS ==================== -->
+    <section id="catalogo" class="py-16 sm:py-24 bg-oat/25 border-y border-oat/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-lavender-vivid">Vitrina Dulce Amor</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-taupe">Nuestro Catálogo</h2>
+                <p class="text-sm sm:text-base text-taupe/80">
+                    Conoce nuestra selección de pasteles, tortas, panes de masa madre y bollería. Haz clic en <strong>"Ver descripción completa"</strong> en cualquier producto para descubrir sus ingredientes, porciones, peso y precio.
+                </p>
+            </div>
+
+            <!-- Barra de Filtros y Buscador -->
+            <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-10 bg-cream p-3 sm:p-4 rounded-3xl shadow-xs border border-oat/60">
+                <!-- Pestañas de Categorías -->
+                <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+                    <button data-category="Todos" class="filter-btn active px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all bg-lavender-vivid text-white shadow-xs cursor-pointer">
+                        Todos
+                    </button>
+                    <button data-category="Pies & Kuchen" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all text-taupe hover:bg-lavender-mist/40 cursor-pointer">
+                        Pies & Kuchen
+                    </button>
+                    <button data-category="Panadería Artesanal" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all text-taupe hover:bg-lavender-mist/40 cursor-pointer">
+                        Panadería Artesanal
+                    </button>
+                    <button data-category="Bollería & Otros" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all text-taupe hover:bg-lavender-mist/40 cursor-pointer">
+                        Alfajores & Otros
+                    </button>
+                </div>
+
+                <!-- Buscador por nombre o ingrediente -->
+                <div class="relative w-full md:w-72 shrink-0">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-taupe/50 text-sm"></i>
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        placeholder="Buscar pastel, pan o ingrediente..." 
+                        class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-oat/25 border border-oat focus:border-lavender-vivid focus:bg-white focus:outline-none text-sm text-taupe placeholder:text-taupe/50 transition-all"
+                    >
+                </div>
+            </div>
+
+            <!-- Cuadrícula de Productos -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Las tarjetas se renderizan dinámicamente con JavaScript -->
+            </div>
+
+            <!-- Mensaje cuando no hay resultados -->
+            <div id="empty-state" class="hidden text-center py-16 bg-cream rounded-3xl border border-oat/60">
+                <div class="w-16 h-16 rounded-full bg-lavender-mist/40 text-lavender-vivid flex items-center justify-center mx-auto mb-4 text-2xl">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                </div>
+                <h3 class="font-serif text-xl font-bold text-taupe mb-1">No encontramos productos con esa búsqueda</h3>
+                <p class="text-sm text-taupe/75 mb-4">Intenta buscar con otro ingrediente o selecciona "Todos" en las categorías.</p>
+                <button onclick="resetFilters()" class="px-6 py-2.5 rounded-full bg-lavender-vivid text-white text-sm font-semibold hover:bg-taupe transition-colors cursor-pointer">
+                    Ver todo el catálogo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN NUESTRA ESENCIA (MISIÓN, VISIÓN Y VALORES) ==================== -->
+    <section id="esencia" class="py-20 sm:py-28 relative overflow-hidden">
+        <!-- Detalles decorativos -->
+        <div class="absolute right-0 bottom-0 w-96 h-96 bg-lavender-mist/25 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-lavender-vivid">Identidad & Filosofía</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-taupe">La Esencia de Dulce Amor</h2>
+                <p class="text-sm sm:text-base text-taupe/80">
+                    Creemos en el respeto por los tiempos de la naturaleza, la nobleza de los ingredientes reales y el cariño puesto en cada pieza que sale de nuestro horno.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Misión, Visión y Valores -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- MISIÓN -->
+                <div class="bg-cream rounded-3xl p-8 sm:p-10 border-2 border-caramel/50 shadow-sm hover:shadow-md transition-all flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-28 h-28 bg-caramel/20 rounded-bl-full pointer-events-none"></div>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-caramel/35 text-taupe flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-wheat-awn"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-caramel block mb-1">Nuestro Propósito</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-taupe mb-4">Misión</h3>
+                        <p class="text-taupe/85 leading-relaxed text-sm sm:text-base">
+                            En <strong>Dulce Amor</strong> elaboramos panes y pasteles artesanales con ingredientes naturales y procesos tradicionales que brindan calidez y sabor auténtico en cada bocado, convirtiendo los momentos cotidianos y celebraciones de nuestras familias en recuerdos inolvidables.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-oat/50 flex items-center gap-2 text-xs font-semibold text-taupe/70">
+                        <i class="fa-solid fa-heart text-lavender-vivid"></i>
+                        <span>Hecho con amor todos los días</span>
+                    </div>
+                </div>
+
+                <!-- VISIÓN -->
+                <div class="bg-gradient-to-b from-lavender-mist/35 to-cream rounded-3xl p-8 sm:p-10 border-2 border-lavender-mist shadow-sm hover:shadow-md transition-all flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-28 h-28 bg-lavender-vivid/15 rounded-bl-full pointer-events-none"></div>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-lavender-vivid text-white flex items-center justify-center text-2xl mb-6 shadow-xs">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-lavender-vivid block mb-1">Nuestro Horizonte</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-taupe mb-4">Visión</h3>
+                        <p class="text-taupe/85 leading-relaxed text-sm sm:text-base">
+                            Ser la panadería y pastelería referente de nuestra comunidad, reconocida por la excelencia de nuestras recetas, la innovación dulce inspirada en sabores naturales y la cercanía cálida y honesta con cada persona que cruza la puerta de <strong>Dulce Amor</strong>.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-lavender-mist/60 flex items-center gap-2 text-xs font-semibold text-taupe/70">
+                        <i class="fa-solid fa-star text-lavender-vivid"></i>
+                        <span>Excelencia e innovación pastelera</span>
+                    </div>
+                </div>
+
+                <!-- VALORES -->
+                <div class="bg-oat/35 rounded-3xl p-8 sm:p-10 border-2 border-oat shadow-sm hover:shadow-md transition-all flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-28 h-28 bg-taupe/10 rounded-bl-full pointer-events-none"></div>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-taupe text-cream flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-taupe/75 block mb-1">Nuestros Pilares</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-taupe mb-4">Valores</h3>
+                        <ul class="space-y-3 text-sm sm:text-base text-taupe/90">
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-lavender-vivid/20 text-lavender-vivid flex items-center justify-center text-xs mt-0.5 shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span><strong>Amor por el oficio:</strong> Dedicación y detalle en cada amasado y decoración.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-lavender-vivid/20 text-lavender-vivid flex items-center justify-center text-xs mt-0.5 shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span><strong>Frescura diaria:</strong> Horneamos en lotes pequeños cada mañana.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-lavender-vivid/20 text-lavender-vivid flex items-center justify-center text-xs mt-0.5 shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span><strong>Honestidad:</strong> Ingredientes nobles, sin premezclas ni conservantes artificiales.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-5 h-5 rounded-full bg-lavender-vivid/20 text-lavender-vivid flex items-center justify-center text-xs mt-0.5 shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span><strong>Calidez humana:</strong> Un trato cercano que te hace sentir en casa.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BANNER INFORMATIVO DE VITRINA ==================== -->
+    <section class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="rounded-3xl bg-gradient-to-r from-taupe to-taupe-dark text-cream p-8 sm:p-12 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-8">
+            <div class="space-y-3 text-center lg:text-left max-w-2xl">
+                <span class="inline-block px-3 py-1 rounded-full bg-lavender-vivid/30 text-lavender-mist text-xs font-semibold uppercase tracking-wider">Vitrina Fresca del Día</span>
+                <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white">Ven a disfrutar de nuestros deliciosos productos en Dulce Amor</h3>
+                <p class="text-cream/85 text-sm sm:text-base">
+                    Todos los productos de nuestro catálogo se elaboran en nuestro taller. Te esperamos en nuestro local para asesorarte personalmente en la elección de tu pastel o pan favorito.
+                </p>
+            </div>
+            <div class="shrink-0">
+                <a href="https://www.google.com/maps/place/Dulce+Amor/@-33.5023375,-70.7071415,19z/data=!4m6!3m5!1s0x9662db3cd9edfb21:0x740114b6f86ebbb0!8m2!3d-33.5021887!4d-70.7073108!16s%2Fg%2F11n52hhr_1?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-full bg-caramel hover:bg-lavender-mist text-taupe-dark font-bold text-sm shadow-md transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Ver Ubicación</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER / CONTACTO ==================== -->
+    <footer id="contacto" class="bg-taupe text-cream pt-16 pb-10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 pb-12 border-b border-cream/15">
+                <!-- Columna 1: Marca -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-lavender-vivid flex items-center justify-center text-white">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <span class="font-serif text-2xl font-bold text-white">Dulce Amor</span>
+                    </div>
+                    <p class="text-sm text-cream/80 leading-relaxed">
+                        Panadería de masa madre y pastelería artesanal donde cada receta nace de la tradición, los ingredientes nobles y el cariño por los detalles.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <!-- Enlace a Instagram con SVG -->
+                        <a 
+                            href="https://www.instagram.com/dulceamorpan?cnvx=Nzg2NW03cTA2Z3l5" 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            aria-label="Instagram de Dulce Amor" 
+                            class="w-10 h-10 rounded-full bg-cream/10 hover:bg-lavender-vivid flex items-center justify-center text-white transition-colors"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <!-- Enlace a WhatsApp con SVG (reemplaza a Facebook) -->
+                        <a 
+                            href="https://wa.me/56912345678" 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            aria-label="WhatsApp de Dulce Amor" 
+                            class="w-10 h-10 rounded-full bg-cream/10 hover:bg-lavender-vivid flex items-center justify-center text-white transition-colors"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"></path>
+                                <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-caramel mb-4">Navegación</h4>
+                    <ul class="space-y-2.5 text-sm text-cream/80">
+                        <li><a href="#inicio" class="hover:text-lavender-mist transition-colors">Inicio</a></li>
+                        <li><a href="#catalogo" class="hover:text-lavender-mist transition-colors">Catálogo de Productos</a></li>
+                        <li><a href="#esencia" class="hover:text-lavender-mist transition-colors">Misión, Visión y Valores</a></li>
+                        <li><a href="#contacto" class="hover:text-lavender-mist transition-colors">Horarios y Ubicación</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Horarios -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-caramel mb-4">Horarios de Atención</h4>
+                    <ul class="space-y-2.5 text-sm text-cream/80">
+                        <li class="flex justify-between">
+                            <span>Lunes a Viernes:</span>
+                            <span class="font-semibold text-white">07:30 – 20:30</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Sábados:</span>
+                            <span class="font-semibold text-white">08:00 – 20:00</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Domingos y Festivos:</span>
+                            <span class="font-semibold text-white">08:30 – 15:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-cream/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>&copy; 2026 Dulce Amor Panadería y Pastelería Artesanal. Todos los derechos reservados.</p>
+                <p>Catálogo informativo de productos artesanales.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DETALLE DE PRODUCTO (SOLO INFORMATIVO) ==================== -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-taupe-dark/60 backdrop-blur-xs">
+        <div class="bg-cream rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-oat modal-animate relative">
+            <!-- Botón cerrar -->
+            <button onclick="closeProductModal()" aria-label="Cerrar detalles" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-cream/95 hover:bg-lavender-vivid text-taupe hover:text-white flex items-center justify-center shadow-md transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div id="modal-content" class="grid grid-cols-1 md:grid-cols-12">
+                <!-- Se rellena dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LÓGICA JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
