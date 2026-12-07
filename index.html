@@ -34,16 +34,18 @@
                 <!-- Enlaces Desktop -->
                 <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-taupe">
                     <a href="#inicio" class="hover:text-lavender-vivid transition-colors py-2">Inicio</a>
-                    <a href="#catalogo" class="hover:text-lavender-vivid transition-colors py-2">Catálogo</a>
+                    <a href="#catalogo" class="hover:text-lavender-vivid transition-colors py-2">Hacer un pedido</a>
+                    <a href="#crea-tu-torta" class="hover:text-lavender-vivid transition-colors py-2">Crea tu torta</a>
                     <a href="#esencia" class="hover:text-lavender-vivid transition-colors py-2">Nuestra Esencia</a>
                     <a href="#contacto" class="hover:text-lavender-vivid transition-colors py-2">Horarios y Ubicación</a>
                 </nav>
 
-                <!-- Botón Acceso Rápido Catálogo & Menú Móvil -->
+                <!-- Botón Acceso Rápido Hacer un Pedido & Menú Móvil -->
                 <div class="flex items-center gap-3">
-                    <a href="#catalogo" class="hidden sm:flex items-center gap-2 bg-lavender-vivid hover:bg-taupe text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm transition-all">
-                        <i class="fa-solid fa-book-open text-xs"></i>
-                        <span>Ver Catálogo</span>
+                    <a href="#seccion-pedidos" class="hidden sm:flex items-center gap-2 bg-lavender-vivid hover:bg-taupe text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm transition-all">
+                        <i class="fa-solid fa-bag-shopping text-xs"></i>
+                        <span>Hacer un pedido</span>
+                        <span id="nav-cart-badge" class="hidden bg-white text-lavender-vivid text-xs font-bold px-2 py-0.5 rounded-full">0</span>
                     </a>
 
                     <!-- Botón hamburguesa móvil -->
@@ -57,7 +59,8 @@
         <!-- Menú desplegable móvil -->
         <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-oat px-4 pt-2 pb-5 space-y-2 shadow-lg">
             <a href="#inicio" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Inicio</a>
-            <a href="#catalogo" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Catálogo</a>
+            <a href="#seccion-pedidos" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Hacer un pedido</a>
+            <a href="#crea-tu-torta" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Crea tu propia torta</a>
             <a href="#esencia" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Nuestra Esencia</a>
             <a href="#contacto" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-taupe font-medium hover:bg-lavender-mist/30">Horarios y Ubicación</a>
         </div>
@@ -84,8 +87,8 @@
                         En <strong>Dulce Amor</strong> combinamos fermentaciones naturales de masa madre con cremas sedosas, frutas frescas y sutiles notas botánicas. Explora nuestro catálogo artesanal y conoce cada una de nuestras creaciones.
                     </p>
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="#catalogo" class="w-full sm:w-auto px-8 py-4 rounded-full bg-lavender-vivid hover:bg-taupe text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
-                            <span>Explorar Catálogo</span>
+                        <a href="#seccion-pedidos" class="w-full sm:w-auto px-8 py-4 rounded-full bg-lavender-vivid hover:bg-taupe text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Hacer un pedido</span>
                             <i class="fa-solid fa-arrow-down text-xs"></i>
                         </a>
                         <a href="#esencia" class="w-full sm:w-auto px-8 py-4 rounded-full bg-oat/40 hover:bg-caramel/40 text-taupe font-semibold text-sm border border-oat transition-all text-center">
@@ -138,15 +141,15 @@
         </div>
     </section>
 
-    <!-- ==================== CATÁLOGO DE PRODUCTOS ==================== -->
+    <!-- ==================== CATÁLOGO DE PRODUCTOS Y PEDIDOS ==================== -->
     <section id="catalogo" class="py-16 sm:py-24 bg-oat/25 border-y border-oat/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="seccion-pedidos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
             <!-- Encabezado de Sección -->
             <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-widest text-lavender-vivid">Vitrina Dulce Amor</span>
                 <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-taupe">Nuestro Catálogo</h2>
                 <p class="text-sm sm:text-base text-taupe/80">
-                    Conoce nuestra selección de pasteles, tortas, panes de masa madre y bollería. Haz clic en <strong>"Ver descripción completa"</strong> en cualquier producto para descubrir sus ingredientes, porciones, peso y precio.
+                    Conoce nuestra selección de pasteles, tortas, panes de masa madre y bollería. Haz clic en <strong>"Ver descripción completa"</strong> en cualquier producto para descubrir sus ingredientes, porciones, peso y precio, o agrégalos directamente a tu pedido.
                 </p>
             </div>
 
@@ -163,7 +166,7 @@
                     <button data-category="Panadería Artesanal" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all text-taupe hover:bg-lavender-mist/40 cursor-pointer">
                         Panadería Artesanal
                     </button>
-                    <button data-category="Bollería & Otros" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all text-taupe hover:bg-lavender-mist/40 cursor-pointer">
+                    <button data-category="Alfajorres & otros" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold whitespace-nowrap transition-all text-taupe hover:bg-lavender-mist/40 cursor-pointer">
                         Alfajores & Otros
                     </button>
                 </div>
@@ -180,21 +183,219 @@
                 </div>
             </div>
 
-            <!-- Cuadrícula de Productos -->
-            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
-                <!-- Las tarjetas se renderizan dinámicamente con JavaScript -->
+            <!-- Distribución Productos + Resumen de Pedido -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Cuadrícula de Productos -->
+                <div class="lg:col-span-8">
+                    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-7">
+                        <!-- Las tarjetas se renderizan dinámicamente con JavaScript -->
+                    </div>
+
+                    <!-- Mensaje cuando no hay resultados -->
+                    <div id="empty-state" class="hidden text-center py-16 bg-cream rounded-3xl border border-oat/60">
+                        <div class="w-16 h-16 rounded-full bg-lavender-mist/40 text-lavender-vivid flex items-center justify-center mx-auto mb-4 text-2xl">
+                            <i class="fa-solid fa-cookie-bite"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-taupe mb-1">No encontramos productos con esa búsqueda</h3>
+                        <p class="text-sm text-taupe/75 mb-4">Intenta buscar con otro ingrediente o selecciona "Todos" en las categorías.</p>
+                        <button onclick="resetFilters()" class="px-6 py-2.5 rounded-full bg-lavender-vivid text-white text-sm font-semibold hover:bg-taupe transition-colors cursor-pointer">
+                            Ver todo el catálogo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Panel Lateral: Tu Pedido -->
+                <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-cream rounded-3xl p-6 sm:p-7 border-2 border-lavender-mist/70 shadow-md">
+                    <div class="flex items-center justify-between pb-4 mb-4 border-b border-oat/60">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-2xl bg-lavender-vivid text-white flex items-center justify-center shadow-xs">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-taupe">Tu Pedido</h3>
+                                <p class="text-xs text-taupe/70">Selecciona productos para encargar</p>
+                            </div>
+                        </div>
+                        <span id="order-count-pill" class="px-3 py-1 rounded-full bg-lavender-mist/40 text-taupe text-xs font-bold">0 ítems</span>
+                    </div>
+
+                    <!-- Lista de productos agregados -->
+                    <div id="order-items-list" class="space-y-3 max-h-80 overflow-y-auto pr-1">
+                        <!-- Se renderiza dinámicamente -->
+                    </div>
+
+                    <!-- Estado vacío del carrito -->
+                    <div id="order-empty-msg" class="text-center py-8 px-4 rounded-2xl bg-oat/20 border border-dashed border-oat">
+                        <i class="fa-solid fa-croissant text-2xl text-lavender-vivid/70 mb-2 block"></i>
+                        <p class="text-sm font-medium text-taupe">Aún no has agregado productos</p>
+                        <p class="text-xs text-taupe/70 mt-1">Usa el botón <strong>"+ Agregar al pedido"</strong> en las tarjetas para armar tu compra.</p>
+                    </div>
+
+                    <!-- Notas opcionales del pedido -->
+                    <div id="order-footer" class="hidden mt-5 pt-4 border-t border-oat/60 space-y-4">
+                        <div>
+                            <label for="order-notes" class="block text-xs font-bold uppercase tracking-wider text-taupe mb-1.5">Nombre o nota para el retiro (opcional)</label>
+                            <input 
+                                type="text" 
+                                id="order-notes" 
+                                placeholder="Ej: Retira Camila a las 17:00..." 
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-oat/20 border border-oat focus:border-lavender-vivid focus:bg-white focus:outline-none text-xs sm:text-sm text-taupe placeholder:text-taupe/50"
+                            >
+                        </div>
+
+                        <div class="flex items-center justify-between py-2 px-3 rounded-2xl bg-caramel/20">
+                            <span class="text-sm font-bold text-taupe">Total Estimado:</span>
+                            <span id="order-total-price" class="font-serif text-2xl font-bold text-lavender-vivid">$0</span>
+                        </div>
+
+                        <div class="space-y-2">
+                            <button 
+                                type="button" 
+                                onclick="sendOrderWhatsApp()" 
+                                class="w-full py-3.5 px-5 rounded-full bg-lavender-vivid hover:bg-taupe text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
+                            >
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Confirmar pedido por WhatsApp</span>
+                            </button>
+                            <button 
+                                type="button" 
+                                onclick="clearOrder()" 
+                                class="w-full py-2 px-4 rounded-full text-xs font-semibold text-taupe/70 hover:text-taupe hover:bg-oat/30 transition-colors cursor-pointer"
+                            >
+                                Vaciar pedido
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN INTERACTIVA: CREA TU PROPIA TORTA ==================== -->
+    <section id="crea-tu-torta" class="py-20 sm:py-28 relative overflow-hidden bg-gradient-to-b from-cream via-lavender-mist/15 to-cream border-b border-oat/50">
+        <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-lavender-mist/30 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-24 w-96 h-96 rounded-full bg-caramel/25 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Encabezado -->
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lavender-mist/40 border border-lavender-mist text-taupe text-xs font-bold uppercase tracking-widest">
+                    <i class="fa-solid fa-wand-magic-sparkles text-lavender-vivid"></i>
+                    Taller Interactivo Dulce Amor
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-taupe">Crea tu propia torta</h2>
+                <p class="text-sm sm:text-base text-taupe/80">
+                    Juega a diseñar tu torta ideal paso a paso. Elige el tamaño, bizcocho, relleno, cobertura y decoración y observa cómo cobra vida en tiempo real.
+                </p>
             </div>
 
-            <!-- Mensaje cuando no hay resultados -->
-            <div id="empty-state" class="hidden text-center py-16 bg-cream rounded-3xl border border-oat/60">
-                <div class="w-16 h-16 rounded-full bg-lavender-mist/40 text-lavender-vivid flex items-center justify-center mx-auto mb-4 text-2xl">
-                    <i class="fa-solid fa-cookie-bite"></i>
+            <!-- Barra de progreso de pasos -->
+            <div class="max-w-4xl mx-auto mb-10">
+                <div id="cake-stepper" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 sm:gap-2.5">
+                    <!-- Se renderiza dinámicamente con JS -->
                 </div>
-                <h3 class="font-serif text-xl font-bold text-taupe mb-1">No encontramos productos con esa búsqueda</h3>
-                <p class="text-sm text-taupe/75 mb-4">Intenta buscar con otro ingrediente o selecciona "Todos" en las categorías.</p>
-                <button onclick="resetFilters()" class="px-6 py-2.5 rounded-full bg-lavender-vivid text-white text-sm font-semibold hover:bg-taupe transition-colors cursor-pointer">
-                    Ver todo el catálogo
-                </button>
+            </div>
+
+            <!-- Contenido Principal: Taller Visual + Panel de Pasos -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Columna Izquierda: Escenario Visual de la Torta -->
+                <div class="lg:col-span-5 bg-cream rounded-3xl p-6 sm:p-8 border-2 border-oat/70 shadow-lg flex flex-col justify-between relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-lavender-vivid flex items-center gap-1.5">
+                            <i class="fa-solid fa-eye"></i> Vista previa en vivo
+                        </span>
+                        <span id="cake-size-badge" class="px-3 py-1 rounded-full bg-caramel/35 text-taupe text-xs font-bold">
+                            Mediana (12-15 porciones)
+                        </span>
+                    </div>
+
+                    <!-- Lienzo Interactivo SVG de la Torta -->
+                    <div class="my-4 py-6 px-4 rounded-3xl bg-gradient-to-b from-lavender-mist/25 via-cream to-oat/35 border border-oat/50 flex flex-col items-center justify-center min-h-[300px] relative">
+                        <div id="cake-visual-container" class="w-full max-w-[290px] transition-all duration-500 ease-out transform">
+                            <!-- SVG dinámico generado por JS -->
+                        </div>
+                        <p id="cake-live-caption" class="mt-3 text-center text-xs font-medium text-taupe/80 italic">
+                            Bizcocho de Vainilla con relleno de Manjar
+                        </p>
+                    </div>
+
+                    <!-- Resumen de elecciones y Precio Estimado -->
+                    <div class="space-y-4 pt-3 border-t border-oat/60">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-taupe mb-2">Tu creación actual:</h4>
+                            <div id="cake-summary-tags" class="flex flex-wrap gap-1.5">
+                                <!-- Etiquetas dinámicas -->
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-lavender-mist/30 border border-lavender-mist">
+                            <div>
+                                <span class="text-xs font-semibold text-taupe/80 block">Precio estimado</span>
+                                <span id="cake-estimated-price" class="font-serif text-2xl sm:text-3xl font-bold text-lavender-vivid">$22.000</span>
+                            </div>
+                            <button 
+                                type="button" 
+                                onclick="orderCustomCakeWhatsApp()" 
+                                class="px-5 py-3.5 rounded-full bg-lavender-vivid hover:bg-taupe text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
+                            >
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Encargar mi torta</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Selector Interactivo por Pasos -->
+                <div class="lg:col-span-7 bg-cream rounded-3xl p-6 sm:p-8 border-2 border-lavender-mist/70 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-6 pb-4 border-b border-oat/60">
+                            <div>
+                                <span id="cake-step-label" class="text-xs font-bold uppercase tracking-widest text-lavender-vivid">Paso 1 de 5</span>
+                                <h3 id="cake-step-title" class="font-serif text-2xl sm:text-3xl font-bold text-taupe">Elige el tamaño</h3>
+                            </div>
+                            <button 
+                                type="button" 
+                                onclick="resetCakeBuilder()" 
+                                class="px-3.5 py-2 rounded-xl bg-oat/30 hover:bg-oat/60 text-taupe text-xs font-semibold transition-colors flex items-center gap-1.5 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-rotate-left"></i>
+                                <span>Reiniciar diseño</span>
+                            </button>
+                        </div>
+
+                        <!-- Tarjetas de opciones del paso actual -->
+                        <div id="cake-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 cake-step-fade">
+                            <!-- Opciones generadas por JS -->
+                        </div>
+                    </div>
+
+                    <!-- Controles de Navegación entre Pasos -->
+                    <div class="mt-8 pt-5 border-t border-oat/60 flex items-center justify-between gap-4">
+                        <button 
+                            type="button" 
+                            id="cake-prev-btn" 
+                            onclick="changeCakeStep(-1)" 
+                            class="px-6 py-3 rounded-full bg-oat/40 hover:bg-caramel/40 text-taupe font-semibold text-sm border border-oat transition-all flex items-center gap-2 cursor-pointer disabled:opacity-40 disabled:pointer-events-none"
+                        >
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                            <span>Paso anterior</span>
+                        </button>
+
+                        <div class="text-xs text-taupe/70 hidden sm:block font-medium">
+                            Puedes volver a cualquier paso para cambiar tu elección
+                        </div>
+
+                        <button 
+                            type="button" 
+                            id="cake-next-btn" 
+                            onclick="changeCakeStep(1)" 
+                            class="px-7 py-3 rounded-full bg-lavender-vivid hover:bg-taupe text-white font-semibold text-sm shadow-sm transition-all flex items-center gap-2 cursor-pointer"
+                        >
+                            <span id="cake-next-text">Siguiente paso</span>
+                            <i id="cake-next-icon" class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -356,7 +557,8 @@
                     <h4 class="font-serif text-lg font-bold text-caramel mb-4">Navegación</h4>
                     <ul class="space-y-2.5 text-sm text-cream/80">
                         <li><a href="#inicio" class="hover:text-lavender-mist transition-colors">Inicio</a></li>
-                        <li><a href="#catalogo" class="hover:text-lavender-mist transition-colors">Catálogo de Productos</a></li>
+                        <li><a href="#seccion-pedidos" class="hover:text-lavender-mist transition-colors">Hacer un pedido</a></li>
+                        <li><a href="#crea-tu-torta" class="hover:text-lavender-mist transition-colors">Crea tu propia torta</a></li>
                         <li><a href="#esencia" class="hover:text-lavender-mist transition-colors">Misión, Visión y Valores</a></li>
                         <li><a href="#contacto" class="hover:text-lavender-mist transition-colors">Horarios y Ubicación</a></li>
                     </ul>
