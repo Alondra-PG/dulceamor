@@ -1069,8 +1069,6 @@ function renderCakeBuilder(animateCake) {
         nextText.textContent = 'Siguiente paso';
         nextIcon.className = 'fa-solid fa-arrow-right text-xs';
     }
-
-    // 4. Actualizar representación visual y resumen
     visualContainer.innerHTML = renderCakeVisualSVG();
     if (animateCake) {
         visualContainer.classList.remove('cake-pop');
