@@ -34,7 +34,7 @@ const productsData = [
         ingredients: ["Harina", "Azúcar flor", "Mantequilla", "Huevos", "Leche Condensada", "Frambuesas", "Merengue "],
         allergens: "Contiene gluten, huevo y lácteos.",
         badge: "Más Vendido",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRna0F5tPeCnKPXdsosZbVOksbXG7hNbTJG6-4U0ZgD2MuIOkThT3c_7vur&s=10"
+        image: "img/lifind.jpg"
     },
     {
         id: 2,
@@ -47,7 +47,7 @@ const productsData = [
         ingredients: ["Harina de trigo", "Azúcar flor", "Mantequilla", "Huevos", "Leche condensada", "Jugo de limón", "Merengue"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Clásico Individual",
-        image: "https://i.pinimg.com/736x/7d/3d/4d/7d3d4d9c44bcf8b100943208f3a85dae.jpg"
+        image: "img/limind.jpg"
     },
     {
         id: 3,
@@ -60,7 +60,7 @@ const productsData = [
         ingredients: ["Harina de trigo", "Mantequilla", "Azúcar", "Huevo", "Crema pastelera", "Berries de temporada"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Porción Individual",
-        image: "https://tofuu.getjusto.com/orioneat-local/resized2/GSDH8LYQTWmY7mwgA-1024-x.webp"
+        image: "img/migaind.jpg"
     },
     {
         id: 4,
@@ -86,7 +86,7 @@ const productsData = [
         ingredients: ["Harina de trigo", "Mantequilla", "Azúcar", "Huevo", "Yogur natural", "Leche condensada", "Frambuesas"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Tradición Sureña",
-        image: "https://www.midiariodecocina.com/wp-content/uploads/2024/10/Kuchen-suren%CC%83o02.jpg"
+        image: "img/sureind.jpg"
     },
     {
         id: 6,
@@ -99,7 +99,7 @@ const productsData = [
         ingredients: ["Harina de trigo", "Mantequilla", "Azúcar", "Huevo", "Manzanas"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Porción Individual",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jRkajgvDxzaf5uqACnGxMhS2uXnkovJjIx1ZyXeqyZ-NPe60LnSnZXM&s=10"
+        image: "img/manzaind.jpg"
     },
     {
         id: 7,
@@ -164,7 +164,7 @@ const productsData = [
         ingredients: ["Harina de trigo", "Huevos", "Azúcar", "Manjar", "Chocolate"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Dulce Típico Chileno",
-        image: "https://tofuu.getjusto.com/orioneat-local/resized2/WaKnkGtB6RuKquLtc-300-x.webp"
+        image: "img/mendocino.jpg"
     },
     {
         id: 12,
@@ -177,13 +177,13 @@ const productsData = [
         ingredients:["Harina de trigo", "Mantequilla", "Azúcar", "Huevos", "Manjar"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Dulce Típico Chileno",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkmThRPumo8VOSR8SPI9KwJBvRscBJGWN2dsZ7r5OZFKYL3FgKy9s8xCk&s=10"
+        image: "img/delicia.jpg"
     },
     {
         id: 13,
         name: "Marraqueta Crujiente de Panadería",
         category: "Panes Chilenos",
-        price: 1800,
+        price: 2600,
         weight: "1 kg aprox. • 8 a 10 unidades",
         shortDesc: "Pan batido tradicional chileno de corteza dorada y crujiente con miga suave y alveolada, recién horneado.",
         fullDesc: "Clásica marraqueta o pan batido chileno horneado al punto, con corteza tostada y crujiente y miga tierna por dentro. Ideal para el desayuno o la once.",
@@ -196,7 +196,7 @@ const productsData = [
         id: 14,
         name: "Hallulla Artesanal con Mantequilla",
         category: "Panes Chilenos",
-        price: 2000,
+        price: 2600,
         weight: "1 kg aprox. • 10 a 12 unidades",
         shortDesc: "Hallulla redonda tradicional de textura suave y tierna, perfecta para acompañar con queso, palta o manjar.",
         fullDesc: "Hallulla tradicional chilena de masa suave y aroma casero, horneada hasta lograr un tono dorado parejo. Muy versátil para cualquier hora del día.",
@@ -209,7 +209,7 @@ const productsData = [
         id: 15,
         name: "Dobladita Casera Tradicional",
         category: "Panes Chilenos",
-        price: 2200,
+        price: 300,
         weight: "800 g aprox. • 8 unidades",
         shortDesc: "Masa doblada tradicional con mantequilla y un toque de azúcar o sal, suave por dentro y dorada por fuera.",
         fullDesc: "Tradicional dobladita chilena preparada con dobleces que le entregan una textura suave y delicada, ideal para disfrutar tibia con té o café.",
@@ -261,7 +261,7 @@ const productsData = [
         id: 19,
         name: "Pan de Masa Madre de Molde con Nuez",
         category: "Panadería Artesanal",
-        price: 4200,
+        price: 4500,
         weight: "700 g aprox. • Molde familiar",
         shortDesc: "Pan de molde de fermentación natural con masa madre y trozos de nuez tostada, miga tierna y corteza dorada.",
         fullDesc: "Pan de molde artesanal elaborado con masa madre natural y nueces seleccionadas. Su formato en molde entrega una miga suave y parejita, ideal para sándwiches, tostadas o desayunos.",
@@ -274,7 +274,7 @@ const productsData = [
         id: 20,
         name: "Ciabatta Artesanal",
         category: "Panadería Artesanal",
-        price: 2200,
+        price: 500,
         weight: "250 g aprox. • Unidad",
         shortDesc: "Pan italiano de masa hidratada con corteza fina y crujiente y miga abierta con grandes alvéolos.",
         fullDesc: "Ciabatta artesanal horneada a la piedra, de corteza ligera y tostada y miga húmeda con alvéolos irregulares. Excelente para preparar sándwiches gourmet o acompañar comidas.",
@@ -287,7 +287,7 @@ const productsData = [
         id: 21,
         name: "Pan Toscana con Aceitunas Verdes",
         category: "Panadería Artesanal",
-        price: 3400,
+        price: 700,
         weight: "500 g aprox. • Pieza",
         shortDesc: "Pan toscano artesanal con aceitunas verdes, corteza firme y miga suave y sabrosa.",
         fullDesc: "Pan toscano horneado con aceitunas verdes integradas a la masa, de corteza dorada y miga tierna. Ideal para acompañar comidas, picoteos o tablas.",
@@ -313,27 +313,27 @@ const productsData = [
         id: 23,
         name: "Pañuelos de Manjar con Azúcar Flor",
         category: "Alfajores & Otros",
-        price: 1600,
+        price: 1500,
         weight: "110 g aprox. • Unidad",
         shortDesc: "Masa hojaldrada rellena de manjar y espolvoreada por arriba con azúcar flor.",
         fullDesc: "Clásicos pañuelos dulces rellenos con manjar casero y terminados por arriba con una capa de azúcar flor. Textura tierna y dulce equilibrado.",
         ingredients: ["Harina de trigo", "Manjar", "Mantequilla", "Azúcar flor", "Huevo"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Con Azúcar Flor",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcA1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r&s=10"
+        image: "img/panuelomanjar.jpg"
     },
     {
         id: 24,
         name: "Pañuelos de Crema Pastelera con Azúcar Flor",
         category: "Alfajores & Otros",
-        price: 1600,
+        price: 1500,
         weight: "110 g aprox. • Unidad",
         shortDesc: "Masa dulce rellena de crema pastelera y espolvoreada por arriba con azúcar flor.",
         fullDesc: "Delicados pañuelos rellenos de suave crema pastelera y espolvoreados por arriba con azúcar flor. Ideales para acompañar el té o café.",
         ingredients: ["Harina de trigo", "Crema pastelera", "Leche", "Yemas", "Azúcar flor"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Con Azúcar Flor",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcB2c3D4e5F6g7H8i9J0k1L2m3N4o5P6q7R8s&s=10"
+        image: "img/panuelocrema.jpg"
     },
     {
         id: 25,
@@ -372,13 +372,13 @@ const productsData = [
         ingredients: ["Harina de trigo", "Mantequilla", "Maracuyá", "Leche condensada", "Huevos"],
         allergens: "Contiene gluten, lácteos y huevo.",
         badge: "Cítrico Individual",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcE5f6G7h8I9j0K1l2M3n4O5p6Q7r8S9t0U1v&s=10"
+        image: "img/maraind.jpg"
     },
     {
         id: 28,
         name: "Queque de Frambuesa",
         category: "Alfajores & Otros",
-        price: 3800,
+        price: 3500,
         weight: "450 g aprox. • Unidad",
         shortDesc: "Queque casero de miga tierna y húmeda con frambuesas en su interior.",
         fullDesc: "Queque artesanal preparado con masa esponjosa y frambuesas frescas o de temporada, ideal para desayunos y once.",
@@ -391,7 +391,7 @@ const productsData = [
         id: 29,
         name: "Queque de Arándano",
         category: "Alfajores & Otros",
-        price: 3800,
+        price: 3500,
         weight: "450 g aprox. • Unidad",
         shortDesc: "Queque suave y esponjoso con arándanos distribuidos en toda la miga.",
         fullDesc: "Queque casero de textura tierna con arándanos que aportan jugosidad y un sabor frutal equilibrado.",
@@ -404,7 +404,7 @@ const productsData = [
         id: 30,
         name: "Queque con Chispas de Chocolate",
         category: "Alfajores & Otros",
-        price: 3800,
+        price: 3500,
         weight: "450 g aprox. • Unidad",
         shortDesc: "Queque casero de miga suave con chispas de chocolate en cada porción.",
         fullDesc: "Queque tradicional de textura esponjosa salpicado con chispas de chocolate, perfecto para acompañar con leche, café o té.",
