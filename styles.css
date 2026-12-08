@@ -65,3 +65,24 @@ h1, h2, h3, .font-serif {
 .cake-step-fade {
     animation: stepFadeIn 0.28s ease-out forwards;
 }
+
+/* Espaciado extra en pantallas pequeñas para evitar que la barra inferior tape contenido */
+@media (max-width: 1023px) {
+    body {
+        padding-bottom: 5rem;
+    }
+}
+
+button, a, input {
+    touch-action: manipulation;
+}
+
+/* Garantizar barra de categorías fija al hacer scroll */
+#catalogo, #seccion-pedidos {
+    overflow: visible;
+}
+#sticky-category-bar {
+    position: sticky;
+    top: 5rem;
+    z-index: 30;
+}

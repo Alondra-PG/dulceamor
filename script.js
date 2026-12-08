@@ -38,41 +38,41 @@ const productsData = [
     },
     {
         id: 2,
-        name: "Pie de limón individual",
+        name: "Pie de Limón Individual",
         category: "Pies & Kuchen",
         price: 2500,
-        weight: "1.8 kg • 14 porciones",
-        shortDesc: "Masa de repostería delicadamente horneada, con cremoso relleno de limón y una suave cubierta de merengue.",
-        fullDesc: "Nuestra versión clásica del pie de limón. Elaborado con una delicada masa de repostería, relleno de una cremosa preparación de limón fresco y leche condensada, coronado con merengue suavemente dorado.",
-        ingredients: ["Harina", "Azúcar flor", "Mantequilla", "Huevos", "Leche Condensada", "Merengue "],
+        weight: "180 g aprox. • 1 porción",
+        shortDesc: "Base de masa dulce horneada con cremoso relleno cítrico de limón y cubierta suave de merengue.",
+        fullDesc: "Versión individual de nuestro clásico pie de limón. Elaborado con masa de repostería horneada, relleno cremoso de limón y leche condensada y coronado con merengue suavemente dorado.",
+        ingredients: ["Harina de trigo", "Azúcar flor", "Mantequilla", "Huevos", "Leche condensada", "Jugo de limón", "Merengue"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "Especialidad",
+        badge: "Clásico Individual",
         image: "https://i.pinimg.com/736x/7d/3d/4d/7d3d4d9c44bcf8b100943208f3a85dae.jpg"
     },
     {
         id: 3,
-        name: "Kuchen de Miga individual ",
+        name: "Kuchen de Miga Individual",
         category: "Pies & Kuchen",
         price: 2500,
-        weight: "1.4 kg • 10 a 12 porciones",
-        shortDesc: "Suave masa horneada con un delicado relleno de crema pastelera con berries y una cubierta crocante de migas dulces.",
-        fullDesc: "Una delicada combinación de suave crema pastelera y berries seleccionados, sobre una fina base de masa de repostería y cubierta con migas dulces horneadas hasta alcanzar un dorado perfecto.",
-        ingredients: ["Harina", "Mantequilla", "Azúcar", " Huevo", "crema pastelera", "berries de temporada"],
+        weight: "190 g aprox. • 1 porción",
+        shortDesc: "Kuchen individual con suave relleno de crema pastelera y berries, coronado con migas dulces doradas.",
+        fullDesc: "Porción individual de kuchen de miga elaborado sobre base de repostería con crema pastelera y berries de temporada, terminado con una cubierta crujiente de migas dulces horneadas.",
+        ingredients: ["Harina de trigo", "Mantequilla", "Azúcar", "Huevo", "Crema pastelera", "Berries de temporada"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "Artesanal",
+        badge: "Porción Individual",
         image: "https://tofuu.getjusto.com/orioneat-local/resized2/GSDH8LYQTWmY7mwgA-1024-x.webp"
     },
     {
         id: 4,
-        name: "Kuchen de nuez individual",
+        name: "Kuchen de Nuez Individual",
         category: "Pies & Kuchen",
         price: 3300,
-        weight: "1.7 kg • 14 porciones",
-        shortDesc: "Masa de repostería delicada con un cremoso relleno de leche condensada y nueces.",
-        fullDesc: "Delicada masa de repostería elaborada con mantequilla y azúcar flor, rellena de una exquisita preparación de leche condensada y nueces, que combina una textura suave con un toque crocante.",
-        ingredients: ["Harina", "Mantequilla", "Azúcar flor", "Nueces ", "Leche Condensada"],
+        weight: "190 g aprox. • 1 porción",
+        shortDesc: "Kuchen individual con relleno cremoso de leche condensada y nueces seleccionadas.",
+        fullDesc: "Formato individual de kuchen de nuez sobre base de repostería casera, relleno de leche condensada y trozos de nuez que aportan textura y sabor tostado.",
+        ingredients: ["Harina de trigo", "Mantequilla", "Azúcar flor", "Nueces", "Leche condensada"],
         allergens: "Contiene gluten, lácteos y frutos secos (nueces).",
-        badge: "Premium",
+        badge: "Porción Individual",
         image: "https://cloudfront-us-east-1.images.arcpublishing.com/copesa/O2PR2TDBAZAN5O243OR6WSOB34.jpg"
     },
     {
@@ -80,12 +80,12 @@ const productsData = [
         name: "Kuchen Sureño Individual",
         category: "Pies & Kuchen",
         price: 2500,
-        weight: "850 g • Pieza entera",
-        shortDesc: "Suave masa de repostería con un cremoso relleno de yogur natural, leche condensada y frambuesas.",
-        fullDesc: "Tradicional kuchen sureño, elaborado sobre una delicada masa de repostería y relleno con una cremosa mezcla de yogur natural, leche condensada y frambuesas, logrando un equilibrio entre dulzura y frescura.",
+        weight: "190 g aprox. • 1 porción",
+        shortDesc: "Kuchen sureño individual con relleno suave de yogur natural, leche condensada y frambuesas.",
+        fullDesc: "Porción individual de kuchen sureño horneado sobre masa de repostería, con relleno cremoso de yogur natural y leche condensada acompañado de frambuesas.",
         ingredients: ["Harina de trigo", "Mantequilla", "Azúcar", "Huevo", "Yogur natural", "Leche condensada", "Frambuesas"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "Masa Madre",
+        badge: "Tradición Sureña",
         image: "https://www.midiariodecocina.com/wp-content/uploads/2024/10/Kuchen-suren%CC%83o02.jpg"
     },
     {
@@ -93,12 +93,12 @@ const productsData = [
         name: "Kuchen de Manzana Individual",
         category: "Pies & Kuchen",
         price: 2500,
-        weight: "750 g • Pieza entera",
-        shortDesc: "Delicada masa de repostería con un suave relleno de manzanas y una dulce cubierta horneada.",
-        fullDesc: "Tradicional kuchen de manzana, elaborado sobre una delicada masa de repostería, relleno de manzanas seleccionadas y una suave preparación cremosa, horneado hasta conseguir un dorado perfecto.",
+        weight: "190 g aprox. • 1 porción",
+        shortDesc: "Kuchen individual de manzana con láminas tiernas y cubierta suave horneada al punto.",
+        fullDesc: "Porción individual de kuchen de manzana en base de repostería casera, relleno con manzanas seleccionadas y horneado hasta lograr un dorado parejo.",
         ingredients: ["Harina de trigo", "Mantequilla", "Azúcar", "Huevo", "Manzanas"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "Artesanal",
+        badge: "Porción Individual",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jRkajgvDxzaf5uqACnGxMhS2uXnkovJjIx1ZyXeqyZ-NPe60LnSnZXM&s=10"
     },
     {
@@ -116,68 +116,302 @@ const productsData = [
     },
     {
         id: 8,
-        name: "Hogaza de masa madre",
+        name: "Hogaza de Masa Madre con Semillas",
         category: "Panadería Artesanal",
         price: 3000,
-        weight: "110 g • Unidad",
-        shortDesc: "Pan artesanal de masa madre, con una mezcla de semillas que aporta textura y sabor.",
-        fullDesc: "Hogaza artesanal de fermentación natural, elaborada con masa madre y enriquecida con semillas de linaza y otras variedades, que aportan un toque crujiente y un sabor rústico.",
+        weight: "650 g aprox. • Hogaza",
+        shortDesc: "Hogaza de masa madre de corteza crujiente y miga alveolada con mezcla de semillas.",
+        fullDesc: "Hogaza artesanal de fermentación natural con masa madre y semillas seleccionadas, horneada para lograr corteza dorada y crujiente con miga suave.",
         ingredients: ["Harina de trigo", "Masa madre natural", "Agua filtrada", "Semillas de linaza", "Mezcla de semillas", "Sal de mar"],
-        allergens: "Contiene gluten. Puede contener trazas de otros alérgenos dependiendo de la mezcla de semillas..",
-        badge: "Masa madre",
+        allergens: "Contiene gluten. Puede contener trazas de semillas o frutos secos.",
+        badge: "Masa Madre",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxqKMim4K7EGtQVDZAg4BML-6J0pSSt8EdGwAcw1G82X5GNDBheBfImqU&s=10"
     },
     {
         id: 9,
-        name: "Pan de masa madre integral con semillas",
+        name: "Pan de Masa Madre Integral con Semillas",
         category: "Panadería Artesanal",
         price: 3500,
-        weight: "160 g • Unidad",
-        shortDesc: "Pan artesanal de masa madre integral, enriquecido con semillas y avena para una textura rústica y nutritiva.",
-        fullDesc: "Hogaza artesanal de fermentación natural, elaborada con harina integral y masa madre, enriquecida con semillas de maravilla, zapallo y linaza, además de avena, que aportan textura, sabor y un toque crujiente.",
+        weight: "700 g aprox. • Hogaza",
+        shortDesc: "Pan de masa madre integral con avena y semillas de maravilla, zapallo y linaza.",
+        fullDesc: "Pan artesanal de masa madre elaborado con harina integral y avena, enriquecido con semillas de maravilla, zapallo y linaza para una textura rústica y nutritiva.",
         ingredients: ["Harina integral de trigo", "Masa madre natural", "Agua filtrada", "Semillas de maravilla", "Semillas de zapallo", "Semillas de linaza", "Avena", "Sal de mar"],
-        allergens: "Contiene gluten (trigo y avena). Puede contener trazas de otros frutos secos o semillas.",
-        badge: "Masa madre integral",
+        allergens: "Contiene gluten (trigo y avena). Puede contener trazas de frutos secos o semillas.",
+        badge: "Masa Madre Integral",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0T8t0m8V1hzfEsVsnqQFbznWbpNCE7hGt2JvqHUznFMPscH5fduYjlj-&s=10"
     },
     {
         id: 10,
         name: "Alfajor Chileno Tradicional",
-        category: "Alfajorres & otros",
+        category: "Alfajores & Otros",
         price: 1500,
-        weight: "160 g • Unidad",
+        weight: "90 g aprox. • Unidad",
         shortDesc: "Dos delicadas tapas de masa, unidas por un suave relleno de manjar y espolvoreadas con azúcar flor.",
         fullDesc: "Tradicional alfajor chileno, elaborado con delicadas tapas de masa horneada, rellenas de abundante manjar y terminadas con un toque de azúcar flor. Una receta clásica que destaca por su textura suave y dulzura equilibrada.",
         ingredients: ["Harina de trigo", "Huevos", "Mantequilla", "Azúcar flor", "Manjar", "Polvos de hornear"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "dulce tipico chileno",
+        badge: "Dulce Típico Chileno",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPH2kKpqlYb3OhsnT3z5_uFZ1GQUNkOneWCfOyNHvd6aMiROLEcq6kUo0&s=10"
     },
     {
         id: 11,
         name: "Mendocino Artesanal",
-        category: "Alfajorres & otros",
+        category: "Alfajores & Otros",
         price: 1500,
-        weight: "160 g • Unidad",
+        weight: "90 g aprox. • Unidad",
         shortDesc: "Delicioso pastel de capas suaves, relleno de manjar y cubierto de chocolate.",
         fullDesc: "Una exquisita combinación de suaves capas de bizcocho, intercaladas con generosas capas de manjar y cubiertas con una delicada cobertura de chocolate, logrando un equilibrio perfecto de sabores y texturas.",
         ingredients: ["Harina de trigo", "Huevos", "Azúcar", "Manjar", "Chocolate"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "dulce tipico chileno",
+        badge: "Dulce Típico Chileno",
         image: "https://tofuu.getjusto.com/orioneat-local/resized2/WaKnkGtB6RuKquLtc-300-x.webp"
     },
     {
         id: 12,
         name: "Alfajor Delicia de Corazón",
-        category: "Alfajorres & otros",
+        category: "Alfajores & Otros",
         price: 1500,
-        weight: "160 g • Unidad",
+        weight: "90 g aprox. • Unidad",
         shortDesc: "Delicado alfajor relleno de manjar, con un corazón decorativo en el centro.",
         fullDesc: "Suaves tapas de masa horneada, unidas por un cremoso relleno de manjar y decoradas con un delicado corazón en el centro, que aporta un toque especial a esta dulce preparación.",
         ingredients:["Harina de trigo", "Mantequilla", "Azúcar", "Huevos", "Manjar"],
         allergens: "Contiene gluten, lácteos y huevo.",
-        badge: "dulce tipico chileno",
+        badge: "Dulce Típico Chileno",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkmThRPumo8VOSR8SPI9KwJBvRscBJGWN2dsZ7r5OZFKYL3FgKy9s8xCk&s=10"
+    },
+    {
+        id: 13,
+        name: "Marraqueta Crujiente de Panadería",
+        category: "Panes Chilenos",
+        price: 1800,
+        weight: "1 kg aprox. • 8 a 10 unidades",
+        shortDesc: "Pan batido tradicional chileno de corteza dorada y crujiente con miga suave y alveolada, recién horneado.",
+        fullDesc: "Clásica marraqueta o pan batido chileno horneado al punto, con corteza tostada y crujiente y miga tierna por dentro. Ideal para el desayuno o la once.",
+        ingredients: ["Harina de trigo", "Agua", "Levadura", "Sal", "Manteca vegetal"],
+        allergens: "Contiene gluten.",
+        badge: "Clásico Chileno",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2tX3y8o5v1g8P9k3L4m6N7o8P9q0R1s2T3u&s=10"
+    },
+    {
+        id: 14,
+        name: "Hallulla Artesanal con Mantequilla",
+        category: "Panes Chilenos",
+        price: 2000,
+        weight: "1 kg aprox. • 10 a 12 unidades",
+        shortDesc: "Hallulla redonda tradicional de textura suave y tierna, perfecta para acompañar con queso, palta o manjar.",
+        fullDesc: "Hallulla tradicional chilena de masa suave y aroma casero, horneada hasta lograr un tono dorado parejo. Muy versátil para cualquier hora del día.",
+        ingredients: ["Harina de trigo", "Agua", "Mantequilla", "Levadura", "Sal"],
+        allergens: "Contiene gluten y lácteos.",
+        badge: "Once Chilena",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9s8T7u6V5w4X3y2Z1a0B9c8D7e6F5g4H3i2J&s=10"
+    },
+    {
+        id: 15,
+        name: "Dobladita Casera Tradicional",
+        category: "Panes Chilenos",
+        price: 2200,
+        weight: "800 g aprox. • 8 unidades",
+        shortDesc: "Masa doblada tradicional con mantequilla y un toque de azúcar o sal, suave por dentro y dorada por fuera.",
+        fullDesc: "Tradicional dobladita chilena preparada con dobleces que le entregan una textura suave y delicada, ideal para disfrutar tibia con té o café.",
+        ingredients: ["Harina de trigo", "Mantequilla", "Agua", "Polvos de hornear", "Sal"],
+        allergens: "Contiene gluten y lácteos.",
+        badge: "Receta Casera",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1a2B3c4D5e6F7g8H9i0J1k2L3m4N5o6P7q&s=10"
+    },
+    {
+        id: 16,
+        name: "Torta Amor Chilena (Hojarasca y Manjar)",
+        category: "Tortas Nacionales",
+        price: 22000,
+        weight: "1.6 kg • 12 a 15 porciones",
+        shortDesc: "Capas de hojarasca crujiente rellenas con abundante manjar y crema pastelera, coronada con frambuesas o frutillas.",
+        fullDesc: "Nuestra Torta Amor inspirada en la pastelería tradicional chilena: capas crocantes de hojarasca intercaladas con manjar y crema, con un acabado dulce y festivo.",
+        ingredients: ["Harina de trigo", "Manjar", "Crema pastelera", "Mantequilla", "Frambuesas"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Tradición Nacional",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcU5v6W7x8Y9z0A1b2C3d4E5f6G7h8I9j0K1l&s=10"
+    },
+    {
+        id: 17,
+        name: "Torta Mil Hojas Tradicional",
+        category: "Tortas Nacionales",
+        price: 24000,
+        weight: "1.8 kg • 14 a 16 porciones",
+        shortDesc: "Delgadas láminas crujientes de hojarasca con abundante manjar casero y cobertura clásica.",
+        fullDesc: "Clásica torta mil hojas de repostería chilena, elaborada con finas capas de masa horneada y generoso manjar que se suaviza deliciosamente.",
+        ingredients: ["Harina de trigo", "Manjar", "Mantequilla", "Huevo", "Azúcar flor"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Clásico Chileno",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcV7w8X9y0Z1a2B3c4D5e6F7g8H9i0J1k2L3m&s=10"
+    },
+    {
+        id: 18,
+        name: "Torta Panqueque Naranja o Chocolate",
+        category: "Tortas Nacionales",
+        price: 23000,
+        weight: "1.7 kg • 12 a 15 porciones",
+        shortDesc: "Finos panqueques caseros intercalados con manjar y toque cítrico de naranja o chocolate artesanal.",
+        fullDesc: "Torta de panqueques caseros hecha a mano, con capas suaves y un relleno equilibrado de manjar y sabor tradicional chileno.",
+        ingredients: ["Harina de trigo", "Huevos", "Leche", "Manjar", "Azúcar"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Especialidad Nacional",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcW9x0Y1z2A3b4C5d6E7f8G9h0I1j2K3l4M5n&s=10"
+    },
+    {
+        id: 19,
+        name: "Pan de Masa Madre de Molde con Nuez",
+        category: "Panadería Artesanal",
+        price: 4200,
+        weight: "700 g aprox. • Molde familiar",
+        shortDesc: "Pan de molde de fermentación natural con masa madre y trozos de nuez tostada, miga tierna y corteza dorada.",
+        fullDesc: "Pan de molde artesanal elaborado con masa madre natural y nueces seleccionadas. Su formato en molde entrega una miga suave y parejita, ideal para sándwiches, tostadas o desayunos.",
+        ingredients: ["Harina de trigo", "Masa madre natural", "Nueces", "Agua filtrada", "Sal de mar"],
+        allergens: "Contiene gluten y frutos secos (nueces).",
+        badge: "Masa Madre y Nuez",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1a2B3c4D5e6F7g8H9i0J1k2L3m4N5o6P7q8R&s=10"
+    },
+    {
+        id: 20,
+        name: "Ciabatta Artesanal",
+        category: "Panadería Artesanal",
+        price: 2200,
+        weight: "250 g aprox. • Unidad",
+        shortDesc: "Pan italiano de masa hidratada con corteza fina y crujiente y miga abierta con grandes alvéolos.",
+        fullDesc: "Ciabatta artesanal horneada a la piedra, de corteza ligera y tostada y miga húmeda con alvéolos irregulares. Excelente para preparar sándwiches gourmet o acompañar comidas.",
+        ingredients: ["Harina de trigo", "Agua", "Levadura o masa madre", "Aceite de oliva", "Sal"],
+        allergens: "Contiene gluten.",
+        badge: "Artesanal",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3b4C5d6E7f8G9h0I1j2K3l4M5n6O7p8Q9r0S&s=10"
+    },
+    {
+        id: 21,
+        name: "Pan Toscana con Aceitunas Verdes",
+        category: "Panadería Artesanal",
+        price: 3400,
+        weight: "500 g aprox. • Pieza",
+        shortDesc: "Pan toscano artesanal con aceitunas verdes, corteza firme y miga suave y sabrosa.",
+        fullDesc: "Pan toscano horneado con aceitunas verdes integradas a la masa, de corteza dorada y miga tierna. Ideal para acompañar comidas, picoteos o tablas.",
+        ingredients: ["Harina de trigo", "Aceitunas verdes", "Agua", "Levadura o masa madre", "Sal"],
+        allergens: "Contiene gluten.",
+        badge: "Aceitunas Verdes",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcU5c6D7e8F9g0H1i2J3k4L5m6N7o8P9q0R1s2T&s=10"
+    },
+    {
+        id: 22,
+        name: "Pan Amasado Chileno Tradicional",
+        category: "Panes Chilenos",
+        price: 2000,
+        weight: "1 kg aprox. • 8 a 10 unidades",
+        shortDesc: "Clásico pan amasado chileno de masa suave, dorada y reconfortante, perfecto para la once o el desayuno.",
+        fullDesc: "Pan amasado tradicional chileno preparado de forma casera, con textura tierna por dentro y suave dorado por fuera. Un infaltable en la mesa chilena.",
+        ingredients: ["Harina de trigo", "Manteca o mantequilla", "Agua tibia", "Levadura o polvos de hornear", "Sal"],
+        allergens: "Contiene gluten (y lácteos según preparación).",
+        badge: "Clásico Chileno",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcV7d8E9f0G1h2I3j4K5l6M7n8O9p0Q1r2S3t4U&s=10"
+    },
+    {
+        id: 23,
+        name: "Pañuelos de Manjar con Azúcar Flor",
+        category: "Alfajores & Otros",
+        price: 1600,
+        weight: "110 g aprox. • Unidad",
+        shortDesc: "Masa hojaldrada rellena de manjar y espolvoreada por arriba con azúcar flor.",
+        fullDesc: "Clásicos pañuelos dulces rellenos con manjar casero y terminados por arriba con una capa de azúcar flor. Textura tierna y dulce equilibrado.",
+        ingredients: ["Harina de trigo", "Manjar", "Mantequilla", "Azúcar flor", "Huevo"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Con Azúcar Flor",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcA1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r&s=10"
+    },
+    {
+        id: 24,
+        name: "Pañuelos de Crema Pastelera con Azúcar Flor",
+        category: "Alfajores & Otros",
+        price: 1600,
+        weight: "110 g aprox. • Unidad",
+        shortDesc: "Masa dulce rellena de crema pastelera y espolvoreada por arriba con azúcar flor.",
+        fullDesc: "Delicados pañuelos rellenos de suave crema pastelera y espolvoreados por arriba con azúcar flor. Ideales para acompañar el té o café.",
+        ingredients: ["Harina de trigo", "Crema pastelera", "Leche", "Yemas", "Azúcar flor"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Con Azúcar Flor",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcB2c3D4e5F6g7H8i9J0k1L2m3N4o5P6q7R8s&s=10"
+    },
+    {
+        id: 25,
+        name: "Torta de Piña Clásica Chilena",
+        category: "Tortas Nacionales",
+        price: 22500,
+        weight: "1.6 kg • 12 a 15 porciones",
+        shortDesc: "Torta clásica chilena con bizcocho suave, crema y trozos de piña dulce y fresca.",
+        fullDesc: "Tradicional torta chilena de piña preparada con bizcocho esponjoso, crema suave y trozos de piña que aportan frescura en cada porción.",
+        ingredients: ["Harina de trigo", "Huevos", "Azúcar", "Piña", "Crema"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Clásica Chilena",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcC3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r8S9t&s=10"
+    },
+    {
+        id: 26,
+        name: "Torta Pompadour Clásica Chilena",
+        category: "Tortas Nacionales",
+        price: 23500,
+        weight: "1.7 kg • 12 a 15 porciones",
+        shortDesc: "Clásica torta chilena de capas suaves con manjar y crema pastelera tradicional.",
+        fullDesc: "Torta pompadour de inspiración chilena, elaborada con capas tiernas y relleno cremoso de manjar y crema pastelera.",
+        ingredients: ["Harina de trigo", "Huevos", "Manjar", "Crema pastelera", "Azúcar"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Clásica Chilena",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcD4e5F6g7H8i9J0k1L2m3N4o5P6q7R8s9T0u&s=10"
+    },
+    {
+        id: 27,
+        name: "Pie de Maracuyá Individual",
+        category: "Pies & Kuchen",
+        price: 2600,
+        weight: "180 g aprox. • 1 porción",
+        shortDesc: "Base de masa de repostería con relleno cremoso y aromático de maracuyá y cobertura suave.",
+        fullDesc: "Porción individual de pie de maracuyá con base horneada y relleno cremoso que equilibra el dulzor con el aroma y toque cítrico característico del maracuyá.",
+        ingredients: ["Harina de trigo", "Mantequilla", "Maracuyá", "Leche condensada", "Huevos"],
+        allergens: "Contiene gluten, lácteos y huevo.",
+        badge: "Cítrico Individual",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcE5f6G7h8I9j0K1l2M3n4O5p6Q7r8S9t0U1v&s=10"
+    },
+    {
+        id: 28,
+        name: "Queque de Frambuesa",
+        category: "Alfajores & Otros",
+        price: 3800,
+        weight: "450 g aprox. • Unidad",
+        shortDesc: "Queque casero de miga tierna y húmeda con frambuesas en su interior.",
+        fullDesc: "Queque artesanal preparado con masa esponjosa y frambuesas frescas o de temporada, ideal para desayunos y once.",
+        ingredients: ["Harina de trigo", "Frambuesas", "Huevos", "Mantequilla o aceite", "Azúcar", "Polvos de hornear"],
+        allergens: "Contiene gluten, huevo y lácteos.",
+        badge: "Queque Casero",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcF6g7H8i9J0k1L2m3N4o5P6q7R8s9T0u1V2w&s=10"
+    },
+    {
+        id: 29,
+        name: "Queque de Arándano",
+        category: "Alfajores & Otros",
+        price: 3800,
+        weight: "450 g aprox. • Unidad",
+        shortDesc: "Queque suave y esponjoso con arándanos distribuidos en toda la miga.",
+        fullDesc: "Queque casero de textura tierna con arándanos que aportan jugosidad y un sabor frutal equilibrado.",
+        ingredients: ["Harina de trigo", "Arándanos", "Huevos", "Mantequilla o aceite", "Azúcar", "Polvos de hornear"],
+        allergens: "Contiene gluten, huevo y lácteos.",
+        badge: "Queque Casero",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcG7h8I9j0K1l2M3n4O5p6Q7r8S9t0U1v2W3x&s=10"
+    },
+    {
+        id: 30,
+        name: "Queque con Chispas de Chocolate",
+        category: "Alfajores & Otros",
+        price: 3800,
+        weight: "450 g aprox. • Unidad",
+        shortDesc: "Queque casero de miga suave con chispas de chocolate en cada porción.",
+        fullDesc: "Queque tradicional de textura esponjosa salpicado con chispas de chocolate, perfecto para acompañar con leche, café o té.",
+        ingredients: ["Harina de trigo", "Chispas de chocolate", "Huevos", "Mantequilla o aceite", "Azúcar", "Polvos de hornear"],
+        allergens: "Contiene gluten, huevo y lácteos (puede contener trazas de frutos secos).",
+        badge: "Queque Casero",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcH8i9J0k1L2m3N4o5P6q7R8s9T0u1V2w3X4y&s=10"
     }
 ];
 
@@ -243,10 +477,15 @@ function renderOrderPanel() {
         }
     }
 
+    const mobileBar = document.getElementById('mobile-order-bar');
+    const mobileCount = document.getElementById('mobile-bar-count');
+    const mobileTotal = document.getElementById('mobile-bar-total');
+
     if (orderCart.length === 0) {
         listEl.innerHTML = '';
         emptyEl.classList.remove('hidden');
         footerEl.classList.add('hidden');
+        if (mobileBar) mobileBar.classList.add('hidden');
         return;
     }
 
@@ -280,6 +519,11 @@ function renderOrderPanel() {
     }).join('');
 
     totalEl.textContent = formatPrice(grandTotal);
+    if (mobileBar && mobileCount && mobileTotal) {
+        mobileCount.textContent = totalItems;
+        mobileTotal.textContent = formatPrice(grandTotal);
+        mobileBar.classList.remove('hidden');
+    }
 }
 
 function sendOrderWhatsApp() {
@@ -339,7 +583,7 @@ function renderProducts() {
         const qtyBadge = inCart ? ` (${inCart.quantity})` : '';
 
         return `
-        <article onclick="openProductModal(${product.id})" class="bg-cream rounded-3xl overflow-hidden border border-oat/70 shadow-xs card-hover flex flex-col justify-between group cursor-pointer">
+        <article onclick="openProductModal(${product.id})" class="bg-cream rounded-2xl sm:rounded-3xl overflow-hidden border border-oat/70 shadow-xs card-hover flex flex-col justify-between group cursor-pointer">
             <div>
                 <!-- Imagen del producto -->
                 <div class="relative aspect-[4/3] overflow-hidden bg-oat/30">
@@ -350,46 +594,46 @@ function renderProducts() {
                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     >
                     <!-- Etiqueta superior izquierda -->
-                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cream/95 backdrop-blur-xs text-taupe text-xs font-bold shadow-xs border border-oat/50">
+                    <span class="hidden sm:inline-block absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cream/95 backdrop-blur-xs text-taupe text-xs font-bold shadow-xs border border-oat/50">
                         ${product.badge}
                     </span>
                     <!-- Precio flotante -->
-                    <span class="absolute bottom-3.5 right-3.5 px-3.5 py-1.5 rounded-2xl bg-lavender-vivid text-white font-bold text-sm shadow-md">
+                    <span class="absolute bottom-2 right-2 sm:bottom-3.5 sm:right-3.5 px-2.5 py-1 sm:px-3.5 sm:py-1.5 rounded-xl sm:rounded-2xl bg-lavender-vivid text-white font-bold text-xs sm:text-sm shadow-md">
                         ${formatPrice(product.price)}
                     </span>
                 </div>
 
                 <!-- Contenido de la tarjeta -->
-                <div class="p-6">
-                    <div class="flex items-center justify-between gap-2 mb-2">
-                        <span class="text-[11px] font-bold uppercase tracking-wider text-lavender-vivid">${product.category}</span>
-                        <span class="text-xs text-taupe/70 font-medium">${product.weight}</span>
+                <div class="p-3 sm:p-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5 sm:gap-2 mb-1 sm:mb-2">
+                        <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-lavender-vivid truncate">${product.category}</span>
+                        <span class="hidden sm:inline text-xs text-taupe/70 font-medium">${product.weight}</span>
                     </div>
-                    <h3 class="font-serif text-xl font-bold text-taupe mb-2 group-hover:text-lavender-vivid transition-colors">
+                    <h3 class="font-serif text-sm sm:text-xl font-bold text-taupe mb-1 sm:mb-2 line-clamp-2 group-hover:text-lavender-vivid transition-colors leading-snug">
                         ${product.name}
                     </h3>
-                    <p class="text-sm text-taupe/80 line-clamp-3 leading-relaxed">
+                    <p class="text-[11px] sm:text-sm text-taupe/80 line-clamp-2 sm:line-clamp-3 leading-snug sm:leading-relaxed">
                         ${product.shortDesc}
                     </p>
                 </div>
             </div>
 
             <!-- Botones de acción -->
-            <div class="px-6 pb-6 pt-2 space-y-2">
+            <div class="px-3 pb-3 sm:px-6 sm:pb-6 pt-1 sm:pt-2 space-y-1.5 sm:space-y-2">
                 <button 
                     type="button"
                     onclick="addToOrder(${product.id}, event)"
-                    class="w-full py-3 px-4 rounded-2xl bg-lavender-vivid hover:bg-taupe text-white font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-xs cursor-pointer"
+                    class="w-full py-2 sm:py-3 px-2.5 sm:px-4 rounded-xl sm:rounded-2xl bg-lavender-vivid hover:bg-taupe text-white font-semibold text-[11px] sm:text-sm transition-all flex items-center justify-center gap-1.5 sm:gap-2 shadow-xs cursor-pointer"
                 >
-                    <i class="fa-solid fa-plus text-xs"></i>
-                    <span>Agregar al pedido${qtyBadge}</span>
+                    <i class="fa-solid fa-plus text-[10px] sm:text-xs"></i>
+                    <span class="truncate">Agregar${qtyBadge}</span>
                 </button>
                 <button 
                     type="button"
-                    class="w-full py-2.5 px-4 rounded-2xl bg-oat/35 group-hover:bg-caramel/35 text-taupe font-semibold text-xs transition-all flex items-center justify-center gap-2 border border-oat/60 cursor-pointer"
+                    class="w-full py-1.5 sm:py-2.5 px-2 sm:px-4 rounded-xl sm:rounded-2xl bg-oat/35 group-hover:bg-caramel/35 text-taupe font-semibold text-[10px] sm:text-xs transition-all flex items-center justify-center gap-1 sm:gap-2 border border-oat/60 cursor-pointer"
                 >
-                    <span>Ver descripción completa</span>
-                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                    <span class="truncate">Ver detalle</span>
+                    <i class="fa-solid fa-arrow-right text-[10px] sm:text-xs"></i>
                 </button>
             </div>
         </article>
@@ -397,41 +641,38 @@ function renderProducts() {
     }).join('');
 }
 
-// Configurar filtros de categorías
-document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-            b.classList.remove('bg-lavender-vivid', 'text-white', 'shadow-xs');
-            b.classList.add('text-taupe', 'hover:bg-lavender-mist/40');
-        });
-        btn.classList.add('bg-lavender-vivid', 'text-white', 'shadow-xs');
-        btn.classList.remove('text-taupe', 'hover:bg-lavender-mist/40');
-        
-        currentCategory = btn.getAttribute('data-category');
-        renderProducts();
-    });
-});
-
-// Configurar barra de búsqueda
-document.getElementById('search-input').addEventListener('input', (e) => {
-    searchQuery = e.target.value;
-    renderProducts();
-});
-
-function resetFilters() {
-    currentCategory = 'Todos';
-    searchQuery = '';
-    document.getElementById('search-input').value = '';
-    document.querySelectorAll('.filter-btn').forEach((b, idx) => {
-        if (idx === 0) {
+function setActiveCategory(categoryName) {
+    currentCategory = categoryName || 'Todos';
+    document.querySelectorAll('.filter-btn').forEach(b => {
+        const isMatch = b.getAttribute('data-category') === currentCategory;
+        if (isMatch) {
             b.classList.add('bg-lavender-vivid', 'text-white', 'shadow-xs');
             b.classList.remove('text-taupe', 'hover:bg-lavender-mist/40');
+            b.setAttribute('aria-pressed', 'true');
         } else {
             b.classList.remove('bg-lavender-vivid', 'text-white', 'shadow-xs');
             b.classList.add('text-taupe', 'hover:bg-lavender-mist/40');
+            b.setAttribute('aria-pressed', 'false');
         }
     });
     renderProducts();
+}
+
+function initCategoryFilters() {
+    const filtersContainer = document.getElementById('category-filters');
+    if (filtersContainer) {
+        filtersContainer.addEventListener('click', (e) => {
+            const btn = e.target.closest('.filter-btn');
+            if (!btn) return;
+            const categoryName = btn.getAttribute('data-category');
+            setActiveCategory(categoryName);
+        });
+    }
+}
+
+function resetFilters() {
+    searchQuery = '';
+    setActiveCategory('Todos');
 }
 
 // Modal de detalle de producto (solo ficha informativa)
@@ -1069,6 +1310,8 @@ function renderCakeBuilder(animateCake) {
         nextText.textContent = 'Siguiente paso';
         nextIcon.className = 'fa-solid fa-arrow-right text-xs';
     }
+
+    // 4. Actualizar representación visual y resumen
     visualContainer.innerHTML = renderCakeVisualSVG();
     if (animateCake) {
         visualContainer.classList.remove('cake-pop');
@@ -1108,7 +1351,7 @@ function renderCakeBuilder(animateCake) {
     );
 
     summaryTags.innerHTML = tags.map(tag => `
-        <span class="px-2.5 py-1 rounded-lg bg-oat/40 text-taupe text-xs font-semibold">${tag}</span>
+        <span class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg bg-oat/40 text-taupe text-[10px] sm:text-xs font-semibold">${tag}</span>
     `).join('');
 
     priceEl.textContent = formatPrice(calculateCakePrice());
@@ -1168,6 +1411,7 @@ function toggleMobileMenu() {
 
 // Inicializar aplicación
 window.addEventListener('DOMContentLoaded', () => {
+    initCategoryFilters();
     renderProducts();
     renderOrderPanel();
     renderCakeBuilder(false);
